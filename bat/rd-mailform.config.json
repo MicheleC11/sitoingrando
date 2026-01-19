@@ -1,0 +1,8 @@
+{
+  "useSmtp": false,
+  "host": "smtps.aruba.it",
+  "port": 465,
+  "username": "siteform@ingfabriziorando.com",
+  "password": "FabrizioFormMichele!!2025",
+  "recipientEmail": "michelecatalfamo01@gmail.com"
+}
